@@ -1,5 +1,4 @@
-FreeRTOS_extracted/
-FreeRTOSv202212.01.zip
 *.pdf
 scheduler
 *.o
+build/
