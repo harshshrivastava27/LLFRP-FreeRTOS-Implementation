@@ -9,15 +9,26 @@ Pre-emptions) scheduling algorithm from:
 
 ## Build
 
-```
-make
+To build the FreeRTOS POSIX simulator implementation:
+```bash
+cd FreeRTOS_extracted/FreeRTOSv202212.01/FreeRTOS/Demo/Posix_GCC
+bash build.sh
 ```
 
-Produces a `scheduler` binary.
+This produces a `llfrp_demo` binary in the `build/` directory.
+
+(Note: A standalone simulator can still be built in the root directory via `make`, which produces a `scheduler` binary).
 
 ## Run
 
+To run the FreeRTOS simulation:
+```bash
+cd FreeRTOS_extracted/FreeRTOSv202212.01/FreeRTOS/Demo/Posix_GCC
+./build/llfrp_demo
 ```
+
+To run the standalone simulator:
+```bash
 ./scheduler task.txt              # paper's Table I example
 ./scheduler task2.txt -q          # quiet mode (suppress per-tick trace)
 ./scheduler task3.txt -t 2        # threshold = 2
